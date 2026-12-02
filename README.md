@@ -10,22 +10,22 @@ The objective of this project is to transform raw data into meaningful business 
 
 ## 🎯 Business Objectives
 
-* Analyze overall transaction performance.
-* Identify monthly and yearly transaction trends.
-* Compare transaction volume and transaction value across states.
-* Analyze user growth and adoption patterns.
-* Identify high-performing and low-performing regions.
-* Build an interactive dashboard for easy business analysis.
+- Analyze overall transaction performance.
+- Identify monthly and yearly transaction trends.
+- Compare transaction volume and transaction value across states.
+- Analyze user growth and adoption patterns.
+- Identify high-performing and low-performing regions.
+- Build an interactive dashboard for easy business analysis.
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-* **Power BI** – Dashboard development and visualization
-* **Power Query** – Data cleaning and transformation
-* **DAX** – Calculated measures and KPIs
-* **Excel / CSV** – Data source
-* **GitHub** – Project documentation and version control
+- **Power BI** – Dashboard development and visualization
+- **Power Query** – Data cleaning and transformation
+- **DAX** – Calculated measures and KPIs
+- **Excel / CSV** – Data source
+- **GitHub** – Project documentation and version control
 
 ---
 
@@ -35,14 +35,14 @@ The dataset contains information related to PhonePe transactions and users acros
 
 Key attributes include:
 
-* State
-* Year
-* Quarter / Month
-* Transaction Count
-* Transaction Amount
-* User Count
-* User Engagement
-* Geographic information
+- State
+- Year
+- Quarter / Month
+- Transaction Count
+- Transaction Amount
+- User Count
+- User Engagement
+- Geographic information
 
 > **Note:** The dataset is used for educational and analytical purposes.
 
@@ -54,40 +54,40 @@ Key attributes include:
 
 Provides a high-level view of the overall business performance through:
 
-* Total Transactions
-* Total Transaction Value
-* Total Users
-* Average Transaction Value
-* Growth Trends
+- Total Transactions
+- Total Transaction Value
+- Total Users
+- Average Transaction Value
+- Growth Trends
 
 ### 2. Transaction Analysis
 
 Analyzes transaction behavior using:
 
-* Transaction volume trends
-* Transaction value trends
-* Monthly/quarterly performance
-* Transaction type/category analysis
-* Year-over-year comparisons
+- Transaction volume trends
+- Transaction value trends
+- Monthly/quarterly performance
+- Transaction type/category analysis
+- Year-over-year comparisons
 
 ### 3. User Analysis
 
 Provides insights into:
 
-* User growth
-* User adoption
-* User engagement
-* State-wise user distribution
-* Growth patterns over time
+- User growth
+- User adoption
+- User engagement
+- State-wise user distribution
+- Growth patterns over time
 
 ### 4. Geographic Analysis
 
 Uses maps and state-level visualizations to identify:
 
-* Top-performing states
-* Low-performing states
-* Regional transaction patterns
-* Regional user adoption
+- Top-performing states
+- Low-performing states
+- Regional transaction patterns
+- Regional user adoption
 
 ---
 
@@ -108,12 +108,12 @@ Uses maps and state-level visualizations to identify:
 
 The dashboard enables analysis of:
 
-* Which states contribute the highest transaction volume.
-* Which regions generate the highest transaction value.
-* How transaction activity changes over time.
-* How user adoption varies across different regions.
-* Which states show stronger growth potential.
-* Seasonal and quarterly transaction patterns.
+- Which states contribute the highest transaction volume.
+- Which regions generate the highest transaction value.
+- How transaction activity changes over time.
+- How user adoption varies across different regions.
+- Which states show stronger growth potential.
+- Seasonal and quarterly transaction patterns.
 
 ---
 
@@ -121,15 +121,15 @@ The dashboard enables analysis of:
 
 ### Executive Overview
 
-![Dashboard Overview](Screenshots/overview.png)
+![Dashboard Overview](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png)
 
 ### Transaction Analysis
 
-![Transaction Analysis](Screenshots/transactions.png)
+![Transaction Analysis](Screenshots%20Overview/transactions.png)
 
 ### User & Geographic Analysis
 
-![User Analysis](Screenshots/users.png)
+![User Analysis](Screenshots%20Overview/users.png)
 
 ---
 
@@ -152,12 +152,12 @@ The data preparation process included:
 
 Examples of measures created for the dashboard include:
 
-* Total Transactions
-* Total Transaction Value
-* Total Users
-* Average Transaction Value
-* Growth Percentage
-* Year-over-Year Growth
+- Total Transactions
+- Total Transaction Value
+- Total Users
+- Average Transaction Value
+- Growth Percentage
+- Year-over-Year Growth
 
 ---
 
@@ -167,11 +167,11 @@ This dashboard demonstrates how **business data can be transformed into actionab
 
 It can help analysts and decision-makers:
 
-* Monitor transaction performance.
-* Understand customer adoption.
-* Compare regional performance.
-* Identify growth opportunities.
-* Track important business KPIs.
+- Monitor transaction performance.
+- Understand customer adoption.
+- Compare regional performance.
+- Identify growth opportunities.
+- Track important business KPIs.
 
 ---
 
@@ -183,11 +183,11 @@ It can help analysts and decision-makers:
 
 ## 👨‍💻 Author
 
-**Rahul Kumar**
+**Rahul Kumar Lohra**
 
 Data Analytics | Power BI | SQL | Python
 
-[LinkedIn](YOUR_LINKEDIN_LINK) • [GitHub](YOUR_GITHUB_PROFILE)
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-lohra-103bb62a7/) • [GitHub](https://github.com/Rahullkr4)
 
 ---
 
