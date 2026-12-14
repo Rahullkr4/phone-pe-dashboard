@@ -7,6 +7,12 @@
 
 **A Power BI portfolio dashboard that explores payment activity by month, status, service category, and user segment.**
 
+## ▶️ Live Dashboard
+
+[![Open in Power BI](https://img.shields.io/badge/Open%20in%20Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/groups/7e19ada6-f303-432f-bc96-12535df8d21e/reports/23454bd8-77f6-4cbe-8501-76ce25d2dc19/021a985241a644299b6a?experience=power-bi)
+
+Sign in with a Microsoft account that already has access to the report. If you don’t have access, you can still view the dashboard screenshot below.
+
 ## 📌 Project Overview
 
 How do transaction volume and value change through the year? Which payment services account for more value? Does usage differ on weekdays and weekends? This dashboard puts those comparisons on one page and lets users filter the view by month and payment status.
@@ -17,7 +23,7 @@ How do transaction volume and value change through the year? Which payment servi
 
 **[Open the full-size preview](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png)** · **[View the source workbook](Phonepe-Final-Dataset.xlsx)**
 
-The repository includes the workbook and this screenshot. The interactive Power BI report file and a hosted dashboard are not included.
+The repository includes the workbook and this screenshot. Use the Power BI button above to access the interactive report.
 
 ## ✨ Key Features
 
