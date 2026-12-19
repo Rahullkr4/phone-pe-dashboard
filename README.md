@@ -21,9 +21,9 @@ How do transaction volume and value change through the year? Which payment servi
 
 ![Power BI dashboard showing payment trends, status filters, service value, and weekday-versus-weekend usage](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png)
 
-**[Open the full-size preview](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png)** · **[View the source workbook](Phonepe-Final-Dataset.xlsx)**
+**[Open the full-size preview](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png)** · **[Download the original source workbook (21.3 MB)](https://github.com/Rahullkr4/phone-pe-dashboard/raw/refs/heads/main/Phonepe-Final-Dataset.xlsx)**
 
-The repository includes the workbook and this screenshot. Use the Power BI button above to access the interactive report.
+The repository includes the original workbook and this screenshot. Use the Power BI button above to access the interactive report. GitHub cannot preview this large XLSX file; download it directly and open it in Excel or Power BI Desktop. The [Dataset reference](Dataset) provides the workbook location and instructions.
 
 ## ✨ Key Features
 
@@ -59,6 +59,22 @@ flowchart LR
 1. Download [`Phonepe-Final-Dataset.xlsx`](Phonepe-Final-Dataset.xlsx).
 2. Open Power BI Desktop and select **Get Data → Excel workbook** to import it.
 3. Use the [dashboard screenshot](Screenshots%20Overview/Screenshot%202026-09-29%20011012.png) as a reference to recreate the report. Start with transaction count and total value, then add a monthly trend and status filter.
+
+## 🔍 Data quality and KPI validation
+
+The original dashboard is preserved. A later enhancement adds a read-only Python workbook audit and a proposed KPI correction guide to make the analysis reproducible.
+
+- [KPI audit and corrected DAX measure examples](docs/KPI_Validation.md): explains the difference between distinct users, successful transaction count and success rate, separate month-over-month measures, and weekday/weekend interpretation.
+- [Workbook audit script](tools/audit_workbook.py): checks duplicate transaction IDs, missing fields, distinct users, status counts, invalid amounts and dates, and monthly volume.
+- [Automated test](tests/test_audit_workbook.py): a small synthetic workbook validates the audit logic independently of the original data.
+
+```bash
+python -m pip install -r requirements-audit.txt
+python tools/audit_workbook.py Phonepe-Final-Dataset.xlsx --inspect
+python -m unittest discover -s tests -v
+```
+
+The test passed on synthetic data. The original workbook is too large for the repository file-reading integration, so full-dataset reconciliation remains to be performed locally after download. The live Power BI report has not been edited.
 
 ## 👨‍💻 Project Attribution
 
