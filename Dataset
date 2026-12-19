@@ -1,1 +1,15 @@
+PHONEPE DASHBOARD — DATASET
 
+Original Excel workbook: Phonepe-Final-Dataset.xlsx (21.3 MB)
+File page: https://github.com/Rahullkr4/phone-pe-dashboard/blob/main/Phonepe-Final-Dataset.xlsx
+Direct download: https://github.com/Rahullkr4/phone-pe-dashboard/raw/refs/heads/main/Phonepe-Final-Dataset.xlsx
+
+GitHub cannot display a preview because the workbook is large. Use Download raw file on the file page, then open the downloaded XLSX in Excel or Power BI Desktop.
+
+The workbook is preserved in the repository root, rather than stored inside this text reference. This is an educational portfolio dataset; it is not presented as an official PhonePe data release.
+
+For sheet and column inspection, run:
+  python -m pip install -r requirements-audit.txt
+  python tools/audit_workbook.py Phonepe-Final-Dataset.xlsx --inspect
+
+See docs/KPI_Validation.md for data checks and suggested DAX measures.
